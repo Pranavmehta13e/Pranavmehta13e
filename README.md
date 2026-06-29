@@ -1,21 +1,281 @@
-# 💫 About Me:
-IT projects, data analysis tasks, and building practical tech skills.<br>👯 I’m looking to collaborate on<br>IT-based projects, analytics dashboards, automation tools, and beginner-friendly tech ideas.<br>🤝 I’m looking for help with<br>Real-world IT exposure, system-level concepts, and improving industry-ready skills.<br>🌱 I’m currently learning<br>Data Science fundamentals, IT technologies, tools used in the software industry, and problem-solving.<br>💬 Ask me about<br>IT fundamentals, data analytics, Power BI, Python basics, and tech career planning.<br>⚡ Fun fact<br>I’m preparing for both IT roles and data-driven careers, not limiting myself to one path 🚀
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,30:1a0533,70:7B5EFF,100:00E5FF&height=240&section=header&text=Pranav%20Mehta&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Data%20Analyst%20%7C%20BI%20Developer%20%7C%20ML%20Enthusiast&descAlignY=65&descSize=20&descColor=c4b5fd" width="100%"/>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pranav__13e) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pranavmehta13e) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pranavmehta9175@gmail.com) 
+</div>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![PocketBase](https://img.shields.io/badge/pocketbase-%23b8dbe4.svg?style=for-the-badge&logo=Pocketbase&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=for-the-badge&logo=amd&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Pranavmehta13e&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Pranavmehta13e&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Pranavmehta13e&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<div align="center">
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Pranavmehta13e&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&duration=2800&pause=900&color=7B5EFF&center=true&vCenter=true&multiline=false&width=700&height=50&lines=📊+Turning+Raw+Data+into+Business+Decisions;🔍+Power+BI+%7C+Python+%7C+SQL+%7C+Machine+Learning+%7C+NLP;📈+Built+6%2B+End-to-End+Analytics+Projects;🟢+Actively+Seeking+Data+Analyst+%2F+BI+Developer+Roles)](https://git.io/typing-svg)
+
+</div>
+
+<br/>
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranavmehta13e/)
+[![Gmail](https://img.shields.io/badge/Gmail-pranavmehta9175-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pranavmehta9175@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Pranavmehta13e-%23121011?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pranavmehta13e)
+[![Instagram](https://img.shields.io/badge/Instagram-pranav__13e-%23E4405F?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/pranav__13e/)
+[![Phone](https://img.shields.io/badge/Call-9175197822-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+919175197822)
+
+</div>
+
+<br/>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Pranavmehta13e&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🧠 Who Am I?
+
+```python
+class PranavMehta:
+
+    name        = "Pranav Mehta"
+    location    = "Pune, Maharashtra, India 📍"
+    education   = "BCA (Data Science) — Final Year @ Sri Balaji University, Pune"
+
+    core_skills = ["Data Analytics", "Business Intelligence", "Power BI",
+                   "Machine Learning", "NLP", "Data Visualization"]
+
+    tech_stack  = ["Python", "SQL", "Power BI", "R",
+                   "Pandas", "NumPy", "Scikit-Learn", "Git/GitHub", "HTML/CSS"]
+
+    experience  = ["PMKVY Data Analytics Certification (Field Project)",
+                   "TCS Data Analytics Job Simulation",
+                   "6+ End-to-End BI & Analytics Projects"]
+
+    goal        = "Land a Data Analyst / BI Developer role where data drives real impact 🚀"
+    open_to     = ["Full-Time", "Internship", "Freelance Analytics Projects"]
+
+    def career_mission(self):
+        return "I don't just build dashboards — I build the clarity that makes decisions obvious. 📊"
+```
+
+---
+
+## 📊 What I Bring to the Table
+
+<div align="center">
+
+| 🔧 Skill Area | 💼 Tools & Technologies | ⭐ Level |
+|:---|:---|:---:|
+| Business Intelligence | Power BI, DAX, Power Query, Excel | ████████░░ Advanced |
+| Data Analysis | Python, Pandas, NumPy, SQL | ███████░░░ Proficient |
+| Machine Learning | Scikit-Learn, NLP, Classification | ██████░░░░ Intermediate |
+| Data Visualization | Plotly, Matplotlib, Power BI Visuals | ████████░░ Advanced |
+| Database & Querying | MySQL, SQL Server, Power Query | ███████░░░ Proficient |
+| Web & Scripting | HTML, CSS, R, Git/GitHub | ██████░░░░ Intermediate |
+
+</div>
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### 📊 Business Intelligence & Visualization
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+
+### 🐍 Data Science & ML
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-7B5EFF?style=for-the-badge&logo=openai&logoColor=white)
+
+### 🗄️ Databases & Querying
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Microsoft SQL Server](https://img.shields.io/badge/MS%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+
+### 🌐 Web & DevTools
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📈 Sales Performance Dashboard
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat-square)
+
+Field project built during **PMKVY Data Analytics** training. Tracks revenue trends, regional performance, and team-level KPIs using dynamic DAX measures and interactive slicers. Business-ready layout designed for C-suite storytelling.
+
+> 🎯 *Impact: Simulated 15% improvement in sales visibility for the use case*
+
+</td>
+<td width="50%" valign="top">
+
+### 🌦️ WeatherIQ Insights Dashboard
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![WeatherAPI](https://img.shields.io/badge/WeatherAPI-0099CC?style=flat-square)
+![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=flat-square)
+
+Live **Weather Intelligence Dashboard** powered by WeatherAPI.com. Pulls real-time Pune weather data into a dark-themed dual-page BI report — forecasts, humidity trends, and condition analytics, all auto-refreshed.
+
+> 🎯 *Real-time API integration with Power Query + custom dark UI*
+
+**[🔗 View Project →](https://github.com/Pranavmehta13e/WeatherIQ-Insights-Dashboard)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚚 Supply Chain Analytics — Dual Dashboard
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-0078D4?style=flat-square)
+![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=flat-square)
+
+Enterprise-grade BI solution with two pages — **Executive Overview** and **Vendor Performance**. Complex DAX time-intelligence, KPI benchmarking, and drill-through — mirrors real industry reporting structures.
+
+> 🎯 *Modeled after actual supply chain BI workflows used in enterprise*
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Data Analysis Dashboard
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+
+End-to-end EDA pipeline — data cleaning, outlier detection, statistical summaries, and interactive Plotly charts. Clean, reproducible Python codebase built for communication, not just analysis.
+
+> 🎯 *Demonstrates full analyst workflow: ingest → clean → analyze → visualize*
+
+**[🔗 View Project →](https://github.com/Pranavmehta13e/Data-Analysis-Dashboard)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 UpNextAI Portfolio
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![AI](https://img.shields.io/badge/AI%20Powered-7B5EFF?style=flat-square)
+
+Collaborative full-stack portfolio with **AI-powered features**, 3D animated identity card, dynamic project showcase, and responsive modern UI. Built with Next.js — demonstrates web + AI integration skills.
+
+**[🔗 View Project →](https://github.com/Pranavmehta13e/UpNextAI-Portfolio)**
+
+</td>
+<td width="50%" valign="top">
+
+> 🎯 *Shows design thinking beyond just data — a full creative identity system*
+
+</td>
+</tr>
+</table>
+
+---
+
+## 💼 Experience & Training
+
+```
+📌  TCS Data Analytics Job Simulation           │  Virtual Experience │  2025
+    └─ Real-world analytics tasks: data cleaning, insight generation,
+       business presentations for Tata Consultancy Services
+
+📌  PMKVY Data Analytics Certification          │  Skill India        │  2024
+    └─ Field project: Sales Performance Dashboard using Excel + Power BI
+       Government-certified program under National Skill Development
+
+📌  BCA (Data Science) — Final Year             │  SBUP, Pune         │  2022–2025
+    └─ Core: Python, SQL, ML, NLP, R, Statistics, DBMS, Data Structures
+```
+
+---
+
+## 📜 Certifications
+
+| 🏅 Certificate | 🏢 Issuer | 📅 Year |
+|:---|:---:|:---:|
+| Data Analytics Job Simulation | Tata Consultancy Services (TCS) | 2025 |
+| Data Analytics & Visualization | PMKVY — Skill India | 2024 |
+| Power BI for Business Intelligence | Microsoft / Coursera | 2025 |
+| SQL for Data Analysis | LinkedIn Learning | 2025 |
+| Python for Data Science & AI | IBM / Coursera | 2024 |
+| Machine Learning Foundations | Coursera | 2024 |
+| NLP with Python | LinkedIn Learning | 2025 |
+
+> ⚠️ *Verify exact cert names against your LinkedIn — update if any differ.*
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Pranavmehta13e&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117&title_color=7B5EFF&icon_color=00E5FF&text_color=E8EDF5" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranavmehta13e&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7B5EFF&text_color=E8EDF5" height="165"/>
+
+</div>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=Pranavmehta13e&theme=tokyonight&hide_border=true&background=0D1117&ring=7B5EFF&fire=00E5FF&currStreakLabel=7B5EFF" width="60%"/>
+
+</div>
+
+<div align="center">
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Pranavmehta13e&bg_color=0D1117&color=7B5EFF&line=00E5FF&point=00FF94&area=true&hide_border=true)
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=Pranavmehta13e&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=4)
+
+</div>
+
+---
+
+## 💡 What Drives Me
+
+<div align="center">
+
+> ### *"I don't just build dashboards —*
+> ### *I build the clarity that makes decisions obvious."*
+
+</div>
+
+---
+
+<div align="center">
+
+### 👀 Profile Views
+![Profile Views](https://komarev.com/ghpvc/?username=Pranavmehta13e&color=7B5EFF&style=for-the-badge&label=PROFILE+VIEWS)
+
+### 🤝 Open to Opportunities — Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranavmehta13e/)
+[![Email](https://img.shields.io/badge/Drop%20a%20Mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pranavmehta9175@gmail.com)
+[![GitHub](https://img.shields.io/badge/Explore%20My%20Work-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pranavmehta13e)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:7B5EFF,100:0D1117&height=130&section=footer" width="100%"/>
+
+</div>
+
