@@ -64,7 +64,7 @@ class PranavMehta:
 | Data Analysis | Python, Pandas, NumPy, SQL | ███████░░░ Proficient |
 | Machine Learning | Scikit-Learn, NLP, Classification | ██████░░░░ Intermediate |
 | Data Visualization | Plotly, Matplotlib, Power BI Visuals | ████████░░ Advanced |
-| Database & Querying | MySQL, SQL Server, Power Query | ███████░░░ Proficient |
+| Databases & Querying | MySQL, SQL Server, Power Query | ███████░░░ Proficient |
 | Web & Scripting | HTML, CSS, R, Git/GitHub | ██████░░░░ Intermediate |
 
 </div>
