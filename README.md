@@ -49,7 +49,7 @@ class PranavMehta:
     open_to     = ["Full-Time", "Internship", "Freelance Analytics Projects"]
 
     def career_mission(self):
-        return "I don't just build dashboards — I build the clarity that makes decisions obvious. 📊"
+        return "I don't just build dashboards — i build the clarity that makes decisions obvious. 📊"
 ```
 
 ---
