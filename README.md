@@ -26,7 +26,7 @@
 
 ---
 
-## 🧠 Who Am I??
+## 🧠 Who Am I?
 
 ```python
 class PranavMehta:
