@@ -214,7 +214,7 @@ Collaborative full-stack portfolio with **AI-powered features**, 3D animated ide
 | SQL for Data Analysis | LinkedIn Learning | 2025 |
 | Python for Data Science & AI | IBM / Coursera | 2024 |
 | Machine Learning Foundations | Coursera | 2024 |
-| NLP with Python | LinkedIn Learning | 2025 |
+| NLP with Python | LinkedIn Learning | 2025. |
 
 > ⚠️ *Verify exact cert names against your LinkedIn — update if any differ.*
 
